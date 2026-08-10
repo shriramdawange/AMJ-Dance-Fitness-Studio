@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="All dance and fitness classes at AMJ Studio — Bollywood, Hip-Hop, Contemporary, Zumba, Yoga, Kids and Choreography.">
+  <title>Classes | AMJ Dance & Fitness Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .class-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:3rem; }
+    .class-card { background:var(--dark-2); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease); }
+    .class-card:hover { transform:translateY(-8px); box-shadow:0 24px 60px rgba(0,0,0,.5); border-color:var(--border-h); }
+    .class-img { width:100%; height:220px; overflow:hidden; background:var(--dark-3); }
+    .class-img img { width:100%; height:100%; object-fit:cover; transition:transform .55s var(--ease); }
+    .class-card:hover .class-img img { transform:scale(1.08); }
+    .class-body { padding:1.5rem; }
+    .class-cat { font-size:.6rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--orange); margin-bottom:.625rem; }
+    .class-title { font-size:1.125rem; font-weight:700; margin-bottom:.625rem; }
+    .class-desc { font-size:.8125rem; color:var(--muted); line-height:1.65; margin-bottom:1.25rem; }
+    .class-level { display:inline-block; padding:.3em .75em; border:1px solid var(--border); border-radius:100px; font-size:.625rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:1.25rem; }
+    @media(max-width:1023px){.class-grid{grid-template-columns:repeat(2,1fr);}}
+    @media(max-width:639px){.class-grid{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+<div class="demo-banner">
+  <span class="demo-banner-dot"></span>
+  Demo Website — For Presentation Purpose Only
+  <span class="demo-banner-sep"></span>
+  Made by <a href="https://quantasolutions.in" target="_blank" rel="noopener">Quanta Solutions</a>
+</div>
+<header class="site-nav" id="site-nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="nav-logo">AMJ<span>.</span></a>
+    <nav class="nav-menu" id="nav-menu">
+      <a href="index.html"        class="nav-link">Home</a>
+      <a href="about.html"        class="nav-link">About</a>
+      <a href="classes.html"      class="nav-link active">Classes</a>
+      <a href="dance.html"        class="nav-link">Dance</a>
+      <a href="fitness.html"      class="nav-link">Fitness</a>
+      <a href="choreography.html" class="nav-link">Choreography</a>
+      <a href="gallery.html"      class="nav-link">Gallery</a>
+      <a href="contact.html"      class="nav-link">Contact</a>
+      <a href="contact.html"      class="btn btn-primary nav-cta">Join AMJ</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="hero-media"><img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?w=1920&q=80" alt="Classes" loading="eager"></div>
+  <div class="wrap"><div class="hero-body">
+    <div class="hero-badge"><span class="pulse"></span><span class="eyebrow" style="margin-bottom:0;">All Programs</span></div>
+    <h1 class="display-xl hero-title">
+      <span class="word">DISCOVER</span>
+      <span class="word">YOUR</span>
+      <span class="word text-orange">MOVEMENT.</span>
+    </h1>
+    <p class="body-lg hero-sub">Every style. Every level. One studio in Chhatrapati Sambhajinagar.</p>
+  </div></div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-header centered text-center" data-reveal="up">
+      <span class="eyebrow" style="justify-content:center;">Filter by</span>
+      <div class="gallery-filter-bar" style="justify-content:center;margin-top:1.5rem;">
+        <button class="gf-btn active" data-filter="all">All Classes</button>
+        <button class="gf-btn" data-filter="dance">Dance</button>
+        <button class="gf-btn" data-filter="fitness">Fitness</button>
+        <button class="gf-btn" data-filter="kids">Kids</button>
+        <button class="gf-btn" data-filter="choreography">Choreography</button>
+      </div>
+    </div>
+
+    <div class="class-grid">
+      <div class="class-card gallery-item" data-category="dance" data-reveal="up" data-delay="1">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=600&q=80" alt="Bollywood" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Dance</div><h3 class="class-title">Bollywood Dance</h3><div class="class-level">All Levels</div><p class="class-desc">Energetic choreography combining traditional Indian moves with modern Bollywood style.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="dance" data-reveal="up" data-delay="2">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1545224144-b38cd309ef69?w=600&q=80" alt="Hip-Hop" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Dance</div><h3 class="class-title">Hip-Hop</h3><div class="class-level">Beginner – Advanced</div><p class="class-desc">Popping, locking, breaking and freestyle — the full spectrum of urban street dance.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="dance" data-reveal="up" data-delay="3">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=600&q=80" alt="Contemporary" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Dance</div><h3 class="class-title">Contemporary</h3><div class="class-level">Intermediate – Advanced</div><p class="class-desc">Fluid movement, floor work and emotional expression through contemporary technique.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="dance" data-reveal="up" data-delay="4">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1599447292345-d8bcf38d2b26?w=600&q=80" alt="Semi-Classical" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Dance</div><h3 class="class-title">Semi-Classical</h3><div class="class-level">All Levels</div><p class="class-desc">Graceful movements inspired by Indian classical dance traditions — timeless and elegant.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="dance" data-reveal="up" data-delay="5">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1547153760-18fc86324498?w=600&q=80" alt="Freestyle" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Dance</div><h3 class="class-title">Freestyle</h3><div class="class-level">All Levels</div><p class="class-desc">Creative expression through improvisation, personal style and free movement.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="dance" data-reveal="up" data-delay="6">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=600&q=80" alt="Jazz Funk" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Dance</div><h3 class="class-title">Jazz Funk</h3><div class="class-level">Intermediate</div><p class="class-desc">High-energy fusion of jazz technique and street funk with serious attitude.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="kids" data-reveal="up" data-delay="1">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1504389273898-e22940b7a8b7?w=600&q=80" alt="Kids Dance" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Kids</div><h3 class="class-title">Kids Dance Classes</h3><div class="class-level">Ages 5 – 12</div><p class="class-desc">Fun, age-appropriate classes building confidence, coordination and creativity.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="fitness" data-reveal="up" data-delay="2">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80" alt="Zumba" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Fitness</div><h3 class="class-title">Zumba</h3><div class="class-level">All Levels</div><p class="class-desc">Dance-fitness party combining Latin and international rhythms for a full-body workout.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="fitness" data-reveal="up" data-delay="3">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80" alt="Yoga" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Fitness</div><h3 class="class-title">Yoga</h3><div class="class-level">All Levels</div><p class="class-desc">Mind-body practice for strength, flexibility, and inner peace — all welcome.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="fitness" data-reveal="up" data-delay="4">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" alt="Ladies Fitness" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Fitness</div><h3 class="class-title">Ladies Fitness</h3><div class="class-level">All Levels</div><p class="class-desc">Specialised women-only batches combining cardio, strength and flexibility training.</p><a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire Now</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="choreography" data-reveal="up" data-delay="5">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="Wedding Choreography" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Choreography</div><h3 class="class-title">Wedding Choreography</h3><div class="class-level">Custom</div><p class="class-desc">Personalised routines for bride, groom, family and friends for the big day.</p><a href="choreography.html" class="btn btn-primary" style="width:100%;justify-content:center;">Learn More</a></div>
+      </div>
+      <div class="class-card gallery-item" data-category="choreography" data-reveal="up" data-delay="6">
+        <div class="class-img"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80" alt="Event Choreography" loading="lazy"></div>
+        <div class="class-body"><div class="class-cat">Choreography</div><h3 class="class-title">Event Choreography</h3><div class="class-level">Custom</div><p class="class-desc">Professional choreography for corporate events, sangeet, parties and celebrations.</p><a href="choreography.html" class="btn btn-primary" style="width:100%;justify-content:center;">Learn More</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="wrap">
+    <div class="cta-wrap" data-reveal="up">
+      <span class="eyebrow" style="justify-content:center;display:flex;align-items:center;gap:.625rem;"><span style="width:22px;height:1.5px;background:var(--orange);display:inline-block;"></span>Not sure where to start?<span style="width:22px;height:1.5px;background:var(--orange);display:inline-block;"></span></span>
+      <h2 class="display-lg" style="margin-top:1rem;">Try a Free<br>Class First.</h2>
+      <p class="body-lg" style="position:relative;z-index:1;max-width:420px;margin:1.25rem auto 0;">Contact us and we will match you with the perfect class for your age and level.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-primary" style="padding:.9375rem 2.25rem;">Book a Free Trial<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <a href="https://wa.me/919356427462?text=Hi%20AMJ%2C%20I%27d%20like%20to%20enquire%20about%20a%20class." target="_blank" rel="noopener" class="btn btn-outline" style="padding:.9375rem 2.25rem;">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><div class="footer-logo">AMJ<span>.</span></div><p class="footer-desc">Dance, fitness and movement experiences in Chhatrapati Sambhajinagar.</p></div><div class="footer-col"><h4>Studio</h4><a href="about.html">About Us</a><a href="team.html">Our Team</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><div class="footer-col"><h4>Programs</h4><a href="dance.html">Dance Classes</a><a href="fitness.html">Fitness</a><a href="choreography.html">Choreography</a><a href="classes.html">All Classes</a></div><div class="footer-col"><h4>Contact</h4><a href="tel:+919356427462">+91 93564 27462</a><a href="https://www.instagram.com/amj_dance_fitness_studio/" target="_blank" rel="noopener">Instagram</a><a href="contact.html">Send Enquiry</a></div></div><div class="footer-bar"><span>&copy; 2026 AMJ Dance &amp; Fitness Studio. All rights reserved.</span><span>Concept website by <a href="https://quantasolutions.in" target="_blank" rel="noopener">Quanta Solutions</a></span></div></div></footer>
+<a href="https://wa.me/919356427462?text=Hi%20AMJ%2C%20I%20want%20to%20know%20more%20about%20your%20classes." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825.737 5.607 2.137 8.048L.057 32l7.933-2.127A15.94 15.94 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm7.567 19.153c-.307-.153-1.813-.893-2.093-.997-.28-.103-.483-.153-.687.153s-.79.997-.969 1.2c-.177.203-.357.227-.663.073-.307-.153-1.295-.477-2.467-1.52-.913-.813-1.53-1.82-1.707-2.127-.173-.297-.018-.458.133-.606.134-.133.307-.35.46-.523.153-.177.203-.3.307-.5.103-.203.05-.377-.025-.53-.075-.153-.687-1.653-.94-2.267-.247-.597-.497-.517-.687-.527-.173-.007-.38-.01-.583-.01s-.533.073-.813.377c-.28.303-1.07 1.043-1.07 2.547s1.093 2.953 1.247 3.157c.153.203 2.143 3.273 5.193 4.587.727.313 1.293.5 1.733.64.73.23 1.393.197 1.92.12.571-.085 1.813-.74 2.067-1.453.253-.717.253-1.33.177-1.453-.073-.127-.277-.203-.583-.357z"/></svg></a>
+<script src="js/app.js"></script>
+</body></html>
